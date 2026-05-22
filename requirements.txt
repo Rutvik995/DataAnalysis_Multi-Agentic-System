@@ -1,0 +1,13 @@
+deepagents
+pydantic-ai 
+langchain-openai 
+aioconsole
+pydantic_ai
+langchain_core
+langchain_openai
+deepagents
+deepagents.backends 
+asyncpg 
+python-dotenv
+plotly 
+pandas

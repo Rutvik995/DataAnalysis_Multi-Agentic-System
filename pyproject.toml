@@ -1,0 +1,15 @@
+[project]
+name = "deep-agent-project"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "aioconsole>=0.8.2",
+    "asyncpg>=0.31.0",
+    "deepagents>=0.6.2",
+    "langchain-openai>=1.2.1",
+    "pandas>=3.0.3",
+    "plotly>=6.7.0",
+    "pydantic-ai>=1.100.0",
+]
